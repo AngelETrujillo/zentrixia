@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Zentrixia | Software Inteligente a la Medida</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    body { font-family: 'Inter', sans-serif; }
+    .gradient { background: linear-gradient(135deg, #0B0F1A, #111827); }
+    .card { background: #1F2937; }
+    .logo-grad {
+      stop-color: #2563EB;
+    }
+    .logo-grad-alt {
+      stop-color: #7C3AED;
+    }
+  </style>
+</head>
+
+<a href="https://wa.me/5218130543182?text=Hola%20quiero%20informaci%C3%B3n%20sobre%20sus%20soluciones"
+   target="_blank"
+   class="fixed bottom-6 right-6 bg-green-500 hover:bg-green-600 text-white w-14 h-14 flex items-center justify-center rounded-full shadow-lg z-50">
+   
+   <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" fill="currentColor" viewBox="0 0 24 24">
+     <path d="M20.52 3.48A11.91 11.91 0 0 0 12.05 0C5.45 0 .07 5.38.07 11.98c0 2.11.55 4.17 1.59 5.98L0 24l6.22-1.63a11.94 11.94 0 0 0 5.83 1.49h.01c6.6 0 11.98-5.38 11.98-11.98 0-3.2-1.25-6.2-3.52-8.4zM12.06 21.5c-1.81 0-3.58-.48-5.13-1.39l-.37-.22-3.69.97.99-3.6-.24-.37a9.45 9.45 0 0 1-1.45-5.01c0-5.25 4.27-9.52 9.53-9.52 2.54 0 4.93.99 6.73 2.79a9.44 9.44 0 0 1 2.79 6.73c0 5.26-4.27 9.52-9.53 9.52zm5.45-7.14c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.95 1.17-.17.2-.35.22-.65.07-.3-.15-1.27-.47-2.42-1.5-.89-.79-1.49-1.76-1.66-2.06-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.6-.92-2.19-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.05 1.03-1.05 2.5s1.07 2.89 1.22 3.09c.15.2 2.1 3.2 5.1 4.48.71.31 1.27.5 1.7.64.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.42.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35z"/>
+   </svg>
+</a>
+
+<body class="bg-[#0B0F1A] text-white">
+
+<!-- NAV -->
+<header class="fixed w-full bg-[#0B0F1A]/80 backdrop-blur border-b border-gray-800 z-50">
+  <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+    <!-- NUEVO LOGO INTEGRADO -->
+    <div class="flex items-center space-x-3">
+        <div class="w-8 h-8">
+            <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M25 75L75 25" stroke="url(#nav_grad)" stroke-width="12" stroke-linecap="round" />
+                <circle cx="25" cy="75" r="5" fill="#2563EB" />
+                <circle cx="75" cy="25" r="5" fill="#7C3AED" />
+                <path d="M25 25H55" stroke="#2563EB" stroke-width="12" stroke-linecap="round" />
+                <path d="M45 75H75" stroke="#7C3AED" stroke-width="12" stroke-linecap="round" />
+                <defs>
+                    <linearGradient id="nav_grad" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" class="logo-grad" />
+                        <stop offset="100%" class="logo-grad-alt" />
+                    </linearGradient>
+                </defs>
+            </svg>
+        </div>
+        <span class="text-xl font-bold tracking-tight">Zentrixia</span>
+    </div>
+
+    <a href="#contacto" class="bg-gradient-to-r from-blue-500 to-purple-600 px-5 py-2 rounded-lg text-sm font-semibold">
+      Agendar demo
+    </a>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="gradient pt-40 pb-24 text-center px-6">
+  <h1 class="text-4xl md:text-6xl font-bold leading-tight max-w-4xl mx-auto">
+    Automatiza procesos y escala tu negocio con 
+    <span class="text-blue-400">software inteligente</span>
+  </h1>
+
+  <p class="mt-6 text-gray-400 max-w-2xl mx-auto">
+    Diseñamos soluciones a la medida con inteligencia artificial para empresas que buscan eficiencia real.
+  </p>
+
+  <div class="mt-8 flex justify-center gap-4 flex-wrap">
+    <a href="#productos" class="bg-gradient-to-r from-blue-500 to-purple-600 px-6 py-3 rounded-lg font-semibold">
+      Ver soluciones
+    </a>
+    <a href="#contacto" class="border border-gray-600 px-6 py-3 rounded-lg font-semibold">
+      Agendar demo
+    </a>
+  </div>
+</section>
+
+<!-- FRASE PODER -->
+<section class="text-center py-12 px-6">
+  <p class="text-xl text-gray-300 max-w-3xl mx-auto">
+    No vendemos software. Diseñamos sistemas que optimizan cómo funciona tu negocio.
+  </p>
+</section>
+
+<!-- PRODUCTOS -->
+<section id="productos" class="py-20 px-6 max-w-7xl mx-auto">
+  <h2 class="text-3xl font-bold text-center mb-12">
+    Soluciones listas para implementar
+  </h2>
+
+  <div class="grid md:grid-cols-2 gap-10">
+
+    <!-- CONSTRUCCION -->
+    <div class="card rounded-2xl overflow-hidden shadow-lg border border-gray-800">
+      <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&q=80&w=800" class="w-full h-52 object-cover">
+      <div class="p-8">
+        <span class="text-green-400 text-sm font-semibold">Disponible</span>
+        <h3 class="text-2xl font-bold mt-2 mb-3">
+          Plataforma inteligente para construcción
+        </h3>
+        <p class="text-gray-400 mb-6">
+          Controla materiales, EPP y operaciones en obra con trazabilidad completa y reducción de pérdidas.
+        </p>
+
+        <ul class="text-sm text-gray-400 space-y-2 mb-6">
+          <li>✔ Control de inventario</li>
+          <li>✔ Trazabilidad completa</li>
+          <li>✔ Reportes automáticos</li>
+          <li>✔ Reducción de fugas</li>
+        </ul>
+
+        <a href="#contacto" class="block text-center bg-blue-600 py-3 rounded-lg font-semibold">
+          Solicitar implementación
+        </a>
+      </div>
+    </div>
+
+    <!-- RESTAURANTES -->
+    <div class="card rounded-2xl overflow-hidden shadow-lg border border-gray-800">
+      <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&q=80&w=800" class="w-full h-52 object-cover">
+      <div class="p-8">
+        <span class="text-yellow-400 text-sm font-semibold">Acceso anticipado</span>
+        <h3 class="text-2xl font-bold mt-2 mb-3">
+          POS inteligente para restaurantes
+        </h3>
+        <p class="text-gray-400 mb-6">
+          Optimiza pedidos, inventario y operación con una solución rápida, intuitiva y escalable.
+        </p>
+
+        <ul class="text-sm text-gray-400 space-y-2 mb-6">
+          <li>✔ Comandas digitales</li>
+          <li>✔ Control de inventario</li>
+          <li>✔ Gestión de caja</li>
+          <li>✔ Flujo optimizado</li>
+        </ul>
+
+        <a href="#contacto" class="block text-center bg-purple-600 py-3 rounded-lg font-semibold">
+          Solicitar acceso
+        </a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- RESULTADOS -->
+<section class="py-20 bg-[#111827] text-center px-6 border-y border-gray-800">
+  <h2 class="text-3xl font-bold mb-10">Resultados que puedes esperar</h2>
+
+  <div class="grid md:grid-cols-3 gap-6 max-w-5xl mx-auto">
+    <div class="card p-6 rounded-xl border border-gray-700">Menos errores operativos</div>
+    <div class="card p-6 rounded-xl border border-gray-700">Mayor control del negocio</div>
+    <div class="card p-6 rounded-xl border border-gray-700">Ahorro de tiempo y costos</div>
+  </div>
+</section>
+
+<!-- SERVICIO CUSTOM -->
+<section class="py-20 px-6 max-w-6xl mx-auto text-center">
+  <h2 class="text-3xl font-bold mb-6">Software a la medida</h2>
+
+  <p class="text-gray-400 max-w-2xl mx-auto mb-8">
+    Si tu operación es única, diseñamos una solución completamente personalizada adaptada a tus procesos.
+  </p>
+
+  <a href="#contacto" class="bg-gradient-to-r from-blue-500 to-purple-600 px-8 py-3 rounded-lg font-semibold">
+    Diseñar solución
+  </a>
+</section>
+
+<!-- CTA FINAL -->
+<section id="contacto" class="py-24 text-center px-6">
+  <h2 class="text-4xl font-bold mb-4">
+    Lleva tu operación al siguiente nivel
+  </h2>
+
+  <p class="text-gray-400 mb-8">
+    Agenda una demo y descubre cómo automatizar tu negocio.
+  </p>
+
+  <form onsubmit="enviarWhatsApp(event)" class="max-w-md mx-auto space-y-4">
+    <input id="nombre" type="text" placeholder="Nombre" required class="w-full p-4 rounded bg-[#1F2937] border border-gray-700 outline-none focus:border-blue-500 transition">
+    <input id="correo" type="email" placeholder="Correo" required class="w-full p-4 rounded bg-[#1F2937] border border-gray-700 outline-none focus:border-blue-500 transition">
+
+    <select id="interes" class="w-full p-4 rounded bg-[#1F2937] border border-gray-700 outline-none focus:border-blue-500 transition appearance-none">
+      <option value="Construcción">Construcción</option>
+      <option value="Restaurante">Restaurante</option>
+      <option value="Software a medida">Software a medida</option>
+    </select>
+
+    <button class="w-full bg-gradient-to-r from-blue-500 to-purple-600 py-4 rounded-lg font-bold shadow-lg shadow-blue-500/20">
+      Agendar demo
+    </button>
+  </form>
+</section>
+
+<!-- FOOTER -->
+<footer class="py-12 text-center text-gray-500 border-t border-gray-800">
+    <div class="flex items-center justify-center space-x-2 mb-4">
+        <div class="w-6 h-6 grayscale opacity-50">
+            <svg viewBox="0 0 100 100" fill="none">
+                <path d="M25 75L75 25M25 25H55M45 75H75" stroke="currentColor" stroke-width="12" stroke-linecap="round" />
+            </svg>
+        </div>
+        <span class="font-bold text-gray-400">Zentrixia</span>
+    </div>
+  <p class="text-xs">© 2026 Zentrixia Systems. Todos los derechos reservados.</p>
+</footer>
+
+<script>
+function enviarWhatsApp(e) {
+  e.preventDefault();
+
+  const nombre = document.getElementById("nombre").value;
+  const correo = document.getElementById("correo").value;
+  const interes = document.getElementById("interes").value;
+
+  const mensaje = `Hola, soy ${nombre}%0A` +
+                  `Correo: ${correo}%0A` +
+                  `Estoy interesado en: ${interes}%0A` +
+                  `Me gustaría agendar una demo.`;
+
+  const numero = "5218130543182"; 
+
+  window.open(`https://wa.me/${numero}?text=${mensaje}`, "_blank");
+}
+</script>
+
+</body>
+</html>
